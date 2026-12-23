@@ -12,7 +12,7 @@ redirect_from:
 <header class="intro">
 <div>
 <h1>Zheng Miao <span lang="zh">苗政</span></h1>
-<p>Ph.D. candidate at UC Davis, co-advised by <a href="https://faculty.engineering.ucdavis.edu/hung/">Tien-Chieh Hung</a> and <a href="https://cs.ucdavis.edu/people/zhe-zhao">Zhe Zhao</a>. I work on <strong>computer vision</strong>, <strong>vision-language models</strong> and <strong>LLM agents</strong>. Previously a Machine Learning Engineer at China Mobile.</p>
+<p>Ph.D. candidate at UC Davis, advised by <a href="https://faculty.engineering.ucdavis.edu/hung/">Tien-Chieh Hung</a> and <a href="https://cs.ucdavis.edu/people/zhe-zhao">Zhe Zhao</a>. I work on <strong>computer vision</strong>, <strong>vision-language models</strong> and <strong>LLM agents</strong>. Previously a Machine Learning Engineer at China Mobile.</p>
 <p><strong>Looking for a Summer 2027 research or ML engineering internship.</strong></p>
 <p class="contact"><a href="mailto:zhmiao@ucdavis.edu">Email</a> / <a href="https://scholar.google.com/citations?user=NJT1fnwAAAAJ&amp;hl=en">Scholar</a> / <a href="https://www.linkedin.com/in/zheng-miao/">LinkedIn</a> / <a href="https://orcid.org/0009-0004-4930-0108">ORCID</a></p>
 </div>
@@ -36,7 +36,7 @@ redirect_from:
 <h3>Fish Counting: From Density Regression to Foundation Models</h3>
 <p class="meta">Foundation models, PEFT, density estimation, ongoing</p>
 <p>Counts dense, overlapping fish. From a lightweight density network in my master's thesis to adapting counting foundation models.</p>
-<p class="paper">First author, Aquaculture America, 2026: <a href="https://www.was.org/Meeting/pdf/Posters/AA2026_0353.pdf">poster on zero-shot vision-language models</a></p>
+<p class="paper">First author, Aquaculture America, 2026: <a href="https://www.was.org/Meeting/pdf/Posters/AA2026_0353.pdf">poster</a></p>
 </div>
 </article>
 <article class="row">
@@ -56,7 +56,7 @@ redirect_from:
 </div>
 </article>
 <article class="row">
-<img src="images/figures/smart_glasses.jpg" alt="Field photo with an excerpt of the image report the pipeline generated for it" width="960" height="600">
+<img src="images/figures/smart_glasses.jpg" alt="App interface with color-coded note categories and their locations on a map" width="960" height="600">
 <div>
 <h3>Vision-Language Field Logging with Smart Glasses</h3>
 <p class="meta">VLM, wearables</p>
@@ -152,10 +152,10 @@ redirect_from:
 </section>
 
 <section>
-<h2>Patents</h2>
+<h2>Patents <span>Granted, China</span></h2>
 <ul class="lines">
-<li><span><a href="https://patents.google.com/patent/CN117136720B/en">Collecting device and method, and storage medium</a></span> <span>Granted 2026, CN117136720B</span></li>
-<li><span><a href="https://patents.google.com/patent/CN115560717B/en">Agricultural machinery operation area measuring method and device</a></span> <span>Granted 2026, CN115560717B</span></li>
+<li><span>Collecting device and method, and storage medium</span> <span>CN117136720B, 2026: <a href="https://patents.google.com/patent/CN117136720B/en">patent</a></span></li>
+<li><span>Agricultural machinery operation area measuring method and device</span> <span>CN115560717B, 2026: <a href="https://patents.google.com/patent/CN115560717B/en">patent</a></span></li>
 </ul>
 </section>
 
