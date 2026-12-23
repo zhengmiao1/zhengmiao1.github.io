@@ -148,8 +148,6 @@ redirect_from:
 <ul class="lines">
 <li><span><a href="https://patents.google.com/patent/CN117136720B/en">Collecting device and method, and storage medium</a></span> <span>Granted 2026, CN117136720B</span></li>
 <li><span><a href="https://patents.google.com/patent/CN115560717B/en">Agricultural machinery operation area measuring method and device</a></span> <span>Granted 2026, CN115560717B</span></li>
-<li><span><a href="https://patents.google.com/patent/CN115578609B/en">Backfat thickness detection method and device</a></span> <span>Granted 2026, CN115578609B</span></li>
-<li><span><a href="https://patents.google.com/patent/CN116264003B/en">Biological sample collection method and device</a></span> <span>Granted 2026, CN116264003B</span></li>
 </ul>
 </section>
 
