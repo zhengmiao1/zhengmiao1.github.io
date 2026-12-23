@@ -45,7 +45,6 @@
     $muted: #4a5058;
     $link: #0b57d0;
     $venue: #b3261e;
-    $tint: #e8f0fe;
 
     max-width: 900px;
     margin: 0 auto;
@@ -75,7 +74,7 @@
     }
 
     h2 {
-        margin: 2.4em 0 .8em;
+        margin: 2em 0 .8em;
         padding: 0;
         border: 0;
         font-size: 1.65em;
@@ -115,102 +114,58 @@
 
     .contact { margin: 1.2em 0 0; font-weight: 600; }
 
-    .callout {
-        margin: 2em 0 0;
-        padding: .8em 1.1em;
-        border-left: 5px solid $link;
-        background: $tint;
-    }
+    h2 span { margin-left: .4em; font-size: .62em; font-weight: 400; color: $muted; }
 
-    .paper {
-        margin: 0 0 1.8em;
-
-        p { margin: 0; }
-        .venue { color: $venue; font-weight: 600; }
-        .blurb { margin-top: .4em; }
-    }
-
-    .group { margin: 1.6em 0 .3em; font-size: 1.25em; color: $link; }
-
-    .role {
+    .row {
         display: flex;
-        flex-wrap: wrap;
-        gap: 0 .4em;
-        margin-bottom: .4em;
-        font-weight: 600;
+        flex-direction: column;
+        gap: .8em;
+        margin: 0 0 1.6em;
 
-        > :last-child { margin-left: auto; color: $muted; font-weight: 400; }
-    }
-
-    .project {
-        border-bottom: 1px solid #d5d9de;
-
-        p { margin: 0; padding: .1em 0 1.1em 1.3em; }
-
-        summary {
-            display: flex;
-            flex-wrap: wrap;
+        @include breakpoint($medium) {
+            flex-direction: row;
             align-items: center;
-            gap: .3em 1em;
-            position: relative;
-            padding: .7em 0 .7em 1.3em;
-            cursor: pointer;
-            list-style: none;
-
-            &::-webkit-details-marker { display: none; }
-
-            &::before {
-                content: '';
-                position: absolute;
-                left: .1em;
-                top: 1.2em;
-                width: .4em;
-                height: .4em;
-                border-right: 2px solid $link;
-                border-bottom: 2px solid $link;
-                transform: rotate(-45deg);
-            }
-
-            &:hover .project__line { color: $link; }
-            &:focus-visible { outline: 2px solid $link; outline-offset: 2px; }
+            gap: 1.6em;
         }
 
-        &[open] summary::before { transform: rotate(45deg); }
+        img {
+            flex: none;
+            width: 100%;
+            max-width: 340px;
+            height: auto;
+            border: 1px solid #d5d9de;
+            border-radius: 4px;
+
+            @include breakpoint($medium) { width: 240px; }
+        }
+
+        p { margin: 0; }
+        .meta { color: $venue; font-weight: 600; }
     }
 
-    .project__line { font-weight: 700; }
-
-    .tags {
-        display: flex;
-        flex-wrap: wrap;
-        gap: .4em;
-
-        @include breakpoint($medium) { margin-left: auto; }
-    }
-
-    .tag {
-        padding: .1em .6em;
-        border-radius: 4px;
-        background: $tint;
-        color: #0842a0;
-        font-size: .84em;
-        font-weight: 600;
-    }
-
-    .plain {
+    .lines {
         margin: 0;
         padding: 0;
         list-style: none;
 
-        li { margin: 0 0 .4em; font-size: inherit; }
+        li {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0 1em;
+            margin: 0;
+            padding: .5em 0;
+            border-top: 1px solid #d5d9de;
+            font-size: inherit;
+
+            > :first-child { font-weight: 600; }
+            > :last-child { margin-left: auto; color: $muted; }
+        }
     }
 
-    .dated li {
-        display: flex;
-        flex-wrap: wrap;
-        gap: 0 1em;
+    .lines--papers li {
+        display: block;
 
-        > :last-child { margin-left: auto; color: $muted; }
+        > * { display: block; }
     }
 }
 
