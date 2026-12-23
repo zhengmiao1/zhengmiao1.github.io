@@ -12,7 +12,7 @@ redirect_from:
 <header class="intro">
 <div>
 <h1>Zheng Miao <span lang="zh">苗政</span></h1>
-<p>I am a Ph.D. candidate in Biological Systems Engineering and an M.S. student in Computer Science at UC Davis, co-advised by <a href="https://faculty.engineering.ucdavis.edu/hung/">Tien-Chieh Hung</a> and <a href="https://cs.ucdavis.edu/people/zhe-zhao">Zhe Zhao</a>.</p>
+<p>I am a Ph.D. candidate in Biological Systems Engineering at UC Davis, co-advised by <a href="https://faculty.engineering.ucdavis.edu/hung/">Tien-Chieh Hung</a> and <a href="https://cs.ucdavis.edu/people/zhe-zhao">Zhe Zhao</a>.</p>
 <p>My research focuses on <strong>computer vision</strong>, <strong>multimodal and vision-language models</strong>, <strong>foundation-model adaptation</strong>, and <strong>LLM agents</strong>.</p>
 <p>Previously, I was a Machine Learning Engineer at China Mobile for three and a half years, developing and deploying detection, pose estimation, and counting systems.</p>
 <p class="contact"><a href="mailto:zhmiao@ucdavis.edu">Email</a> / <a href="https://scholar.google.com/citations?user=NJT1fnwAAAAJ&amp;hl=en">Scholar</a> / <a href="https://www.linkedin.com/in/zheng-miao/">LinkedIn</a> / <a href="https://orcid.org/0009-0004-4930-0108">ORCID</a></p>
@@ -143,7 +143,6 @@ redirect_from:
 <h2>Education</h2>
 <ul class="plain dated">
 <li><span><strong>UC Davis</strong>, Ph.D. in Biological Systems Engineering</span> <span>2024 - 2028 (expected)</span></li>
-<li><span><strong>UC Davis</strong>, M.S. in Computer Science</span> <span>2025 - 2027 (expected)</span></li>
 <li><span><strong>China Agricultural University</strong>, M.S. in Agricultural Electrification and Automation</span> <span>2017 - 2020</span></li>
 <li><span><strong>Shanxi Agricultural University</strong>, B.S. in Agricultural Mechanization and Automation</span> <span>2013 - 2017</span></li>
 </ul>
