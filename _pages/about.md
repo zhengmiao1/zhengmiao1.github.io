@@ -20,57 +20,76 @@ redirect_from:
 </header>
 
 <section>
-<h2>Publications</h2>
-<article class="row">
-<img src="images/figures/fishprotonet.jpg" alt="Fish photo, segmentation, and prototype activation" width="960" height="600">
-<div>
-<h3><a href="https://doi.org/10.1016/j.compag.2026.111884">An Interpretable Framework Using Foundation Models for Fish Sex Identification</a></h3>
-<p class="meta">Computers and Electronics in Agriculture, 2026</p>
-<p><strong>Zheng Miao</strong>, Tien-Chieh Hung. Identifies fish sex from a photo and shows which body regions drove the decision.</p>
-<p class="links"><a href="https://doi.org/10.1016/j.compag.2026.111884">paper</a> / <a href="https://github.com/Thung-lab/fish_gender_recognition">code</a> / <a href="images/research_and_projects/Poster_UCDavis_for_Aquaculture.png">poster</a></p>
-</div>
-</article>
-<article class="row">
-<img src="images/figures/vlm_counting.jpg" alt="Reef photo and predicted fish density map" width="960" height="600">
-<div>
-<h3><a href="https://www.was.org/Meeting/pdf/Posters/AA2026_0353.pdf">Can Vision-Language Models Enable Direct Fish Counting in Aquaculture?</a></h3>
-<p class="meta">Aquaculture America, 2026</p>
-<p><strong>Zheng Miao</strong>, Tien-Chieh Hung, Zhe Zhao. A zero-shot benchmark of vision-language models on underwater scenes.</p>
-<p class="links"><a href="https://www.was.org/Meeting/pdf/Posters/AA2026_0353.pdf">poster</a></p>
-</div>
-</article>
-<ul class="lines lines--papers">
-<li><span><a href="https://doi.org/10.1016/j.rineng.2025.107035">Toward Resource-Intelligent Greenhouses: A Prospective Vision for Drylands</a></span> <span>Co-author, Results in Engineering, 2025</span></li>
-<li><span><a href="https://doi.org/10.1016/j.eswa.2021.115306">S-FPN: A Shortcut Feature Pyramid Network for Sea Cucumber Detection in Underwater Images</a></span> <span>Co-author, Expert Systems with Applications, 2021</span></li>
-<li><span><a href="https://doi.org/10.1111/jwas.12745">Automatic Counting Methods in Aquaculture: A Review</a></span> <span>Co-author, Journal of the World Aquaculture Society, 2021</span></li>
-</ul>
-</section>
-
-<section>
 <h2>Academic Projects</h2>
 <article class="row">
-<img src="images/figures/underwater.jpg" alt="Underwater scene with fish" width="960" height="600">
+<img src="images/figures/fishprotonet.jpg" alt="Prototype decision tree with the matched fish region and its activation map" width="960" height="600">
 <div>
-<h3>Adapting Counting Foundation Models to Underwater Scenes</h3>
-<p class="meta">Foundation models, PEFT</p>
-<p>Joint counting and localization with prompt tuning and parameter-efficient fine-tuning. Ongoing.</p>
+<h3>FishProtoNet: Interpretable Fish Sex Identification</h3>
+<p class="meta">Foundation models, interpretability</p>
+<p>Identifies fish sex from a photo and shows which body regions drove the decision.</p>
+<p class="paper">First author, Computers and Electronics in Agriculture, 2026: <a href="https://doi.org/10.1016/j.compag.2026.111884">paper</a> / <a href="https://github.com/Thung-lab/fish_gender_recognition">code</a> / <a href="images/research_and_projects/Poster_UCDavis_for_Aquaculture.png">poster</a></p>
 </div>
 </article>
 <article class="row">
-<img src="images/figures/fry_counting.jpg" alt="Network architecture and fry density maps" width="960" height="600">
+<img src="images/figures/fish_counting.jpg" alt="Reef photo from IOCFish5K beside its predicted fish density map" width="960" height="600">
 <div>
-<h3>Fish Fry Counting by Density Regression</h3>
-<p class="meta">Density estimation, CNN</p>
-<p>A lightweight network for densely overlapping fry. Master's thesis.</p>
+<h3>Fish Counting: From Density Regression to Foundation Models</h3>
+<p class="meta">Foundation models, PEFT, density estimation, ongoing</p>
+<p>Counts dense, overlapping fish. From a lightweight density network in my master's thesis to adapting counting foundation models.</p>
+<p class="paper">First author, Aquaculture America, 2026: <a href="https://www.was.org/Meeting/pdf/Posters/AA2026_0353.pdf">poster on zero-shot vision-language models</a></p>
+<p class="paper">Co-author, Journal of the World Aquaculture Society, 2021: <a href="https://doi.org/10.1111/jwas.12745">review</a></p>
 </div>
 </article>
-<ul class="lines">
-<li><span>SpermAgent: Multimodal Biological Structure Recognition</span> <span>Multimodal agents</span></li>
-<li><span>Dietary Supplement Assessment and Reasoning Agent</span> <span>LLM agents</span></li>
-<li><span>Vision-Language Field Logging with Smart Glasses</span> <span>VLM, wearables</span></li>
-<li><span>3D Waypoint Navigation for a Simulated Fish Robot</span> <span>PPO, MuJoCo</span></li>
-<li><span>Crop Yield Estimation with Geospatial Embeddings</span> <span>AlphaEarth, remote sensing</span></li>
-</ul>
+<article class="row">
+<img src="images/figures/sperm_agent.jpg" alt="Electron microscopy image with segmented sperm heads, midpieces and tails" width="960" height="600">
+<div>
+<h3>SpermAgent: Multimodal Biological Structure Recognition</h3>
+<p class="meta">Multimodal agents, ongoing</p>
+<p>Prompt-guided recognition of sperm structures in electron microscopy images.</p>
+</div>
+</article>
+<article class="row">
+<img src="images/figures/supplement_agent.jpg" alt="Map of supplement interactions with drugs, conditions and other supplements" width="960" height="600">
+<div>
+<h3>Dietary Supplement Assessment and Reasoning Agent</h3>
+<p class="meta">LLM agents</p>
+<p>Interactive supplement assessment and nutrition consultation.</p>
+</div>
+</article>
+<article class="row">
+<img src="images/figures/smart_glasses.jpg" alt="Field photos of plants logged in the project" width="960" height="600">
+<div>
+<h3>Vision-Language Field Logging with Smart Glasses</h3>
+<p class="meta">VLM, wearables</p>
+<p>Turns photos and voice notes from Meta glasses into categorized farm records.</p>
+</div>
+</article>
+<article class="row">
+<img src="images/figures/fish_robot.jpg" alt="Simulated fish following 3D waypoints in MuJoCo" width="960" height="600">
+<div>
+<h3>3D Waypoint Navigation for a Simulated Fish Robot</h3>
+<p class="meta">PPO, MuJoCo</p>
+<p>A reinforcement learning policy that steers a fish robot through 3D waypoints.</p>
+</div>
+</article>
+<article class="row">
+<img src="images/figures/crop_yield.jpg" alt="False-color satellite view of California cropland" width="960" height="600">
+<div>
+<h3>Crop Yield Estimation with Geospatial Embeddings</h3>
+<p class="meta">AlphaEarth, remote sensing</p>
+<p>Yield prediction across 26 California counties and 41 crop types.</p>
+</div>
+</article>
+<article class="row">
+<img src="images/figures/sfpn.jpg" alt="Shortcut feature pyramid structure" width="960" height="600">
+<div>
+<h3>S-FPN: Sea Cucumber Detection in Underwater Images</h3>
+<p class="meta">Object detection, FPN</p>
+<p>A shortcut feature pyramid network for detecting sea cucumbers.</p>
+<p class="paper">Co-author, Expert Systems with Applications, 2021: <a href="https://doi.org/10.1016/j.eswa.2021.115306">paper</a></p>
+</div>
+</article>
+<p>Also co-author of <a href="https://doi.org/10.1016/j.rineng.2025.107035">Toward Resource-Intelligent Greenhouses: A Prospective Vision for Drylands</a>, Results in Engineering, 2025.</p>
 </section>
 
 <section>
@@ -99,17 +118,39 @@ redirect_from:
 <p>Estimates cultivated farmland area from tractor navigation data.</p>
 </div>
 </article>
-<ul class="lines">
-<li><span>Common Object Detection</span> <span>Deployed</span></li>
-<li><span>Visitor Counting</span> <span>Deployed</span></li>
-<li><span>Satellite Imagery Processing System</span> <span>Remote sensing, NDVI</span></li>
-</ul>
+<article class="row">
+<img src="images/icons/object_detection.svg" alt="" width="960" height="600">
+<div>
+<h3>Common Object Detection</h3>
+<p class="meta">Detection, data augmentation</p>
+<p>General-purpose detectors trained for precision and robustness. Deployed.</p>
+</div>
+</article>
+<article class="row">
+<img src="images/icons/visitor_counting.svg" alt="" width="960" height="600">
+<div>
+<h3>Visitor Counting</h3>
+<p class="meta">Counting, video</p>
+<p>Counts visitors at tourist attractions. Deployed.</p>
+</div>
+</article>
+<article class="row">
+<img src="images/figures/satellite.jpg" alt="Farmland in true color and as an NDVI map" width="960" height="600">
+<div>
+<h3>Satellite Imagery Processing System</h3>
+<p class="meta">Remote sensing, NDVI</p>
+<p>Imagery search and processing for crop monitoring and land classification.</p>
+</div>
+</article>
 </section>
 
 <section>
-<h2>Patent</h2>
+<h2>Patents</h2>
 <ul class="lines">
-<li><span><a href="https://patents.google.com/patent/CN117136720B/en">Collection device and method for fallen fruit</a></span> <span>First inventor, granted 2026, CN117136720B</span></li>
+<li><span><a href="https://patents.google.com/patent/CN117136720B/en">Collecting device and method, and storage medium</a></span> <span>Granted 2026, CN117136720B</span></li>
+<li><span><a href="https://patents.google.com/patent/CN115560717B/en">Agricultural machinery operation area measuring method and device</a></span> <span>Granted 2026, CN115560717B</span></li>
+<li><span><a href="https://patents.google.com/patent/CN115578609B/en">Backfat thickness detection method and device</a></span> <span>Granted 2026, CN115578609B</span></li>
+<li><span><a href="https://patents.google.com/patent/CN116264003B/en">Biological sample collection method and device</a></span> <span>Granted 2026, CN116264003B</span></li>
 </ul>
 </section>
 
@@ -130,5 +171,7 @@ redirect_from:
 <li><span>Feed-Protect-Care Global Ph.D. Platform</span> <span>2025</span></li>
 </ul>
 </section>
+
+<p class="credit">Satellite images contain modified Copernicus Sentinel data 2023 and 2024. Fish robot rendered with the dm_control fish model.</p>
 
 </div>

@@ -118,29 +118,31 @@
 
     .row {
         display: flex;
-        flex-direction: column;
-        gap: .8em;
-        margin: 0 0 1.6em;
+        align-items: center;
+        gap: 1em;
+        margin: 0 0 1.4em;
 
-        @include breakpoint($medium) {
-            flex-direction: row;
-            align-items: center;
-            gap: 1.6em;
-        }
+        @include breakpoint($medium) { gap: 1.6em; }
 
         img {
             flex: none;
-            width: 100%;
-            max-width: 340px;
+            width: 110px;
             height: auto;
             border: 1px solid #d5d9de;
             border-radius: 4px;
 
-            @include breakpoint($medium) { width: 240px; }
+            @include breakpoint($medium) { width: 180px; }
         }
 
         p { margin: 0; }
         .meta { color: $venue; font-weight: 600; }
+        .paper { color: $muted; }
+    }
+
+    .credit {
+        margin: 2.5em 0 0;
+        color: #5c6670;
+        font-size: .8em;
     }
 
     .lines {
@@ -160,12 +162,6 @@
             > :first-child { font-weight: 600; }
             > :last-child { margin-left: auto; color: $muted; }
         }
-    }
-
-    .lines--papers li {
-        display: block;
-
-        > * { display: block; }
     }
 }
 
