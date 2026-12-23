@@ -22,8 +22,8 @@ baidu_site_verification  :  # get baidu_site_verification from https://ziyuan.ba
 # Site Author
 author:
   name             : "Zheng Miao (苗政)"
-  avatar           : "images/android-chrome-192x192.png"
-  bio              : # "Machine Learning Engineer"  # "College"
+  avatar           : "images/profile.jpg"
+  bio              : "Computer Vision & Multimodal AI"
   location         : "Davis, CA, USA"
   employer         :
   pubmed           : 
@@ -43,7 +43,7 @@ author:
   instagram        :
   impactstory      : # e.g., "https://profiles.impactstory.org/u/xxxx-xxxx-xxxx-xxxx"
   lastfm           :
-  linkedin         : "zheng-miao-8128b5248" #"linkedin zheng-miao-8128b5248" # ttps://www.linkedin.com/in/zheng-miao-8128b5248/  # e.g., "linkedin username"
+  linkedin         : "zheng-miao"
   dblp             : # e.g., "https://dblp.org/pid/xx/xxxx.html"
   orcid            : "https://orcid.org/0009-0004-4930-0108" # e.g., "https://orcid.org/xxxx"
   pinterest        :
