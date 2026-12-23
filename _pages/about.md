@@ -133,9 +133,7 @@ redirect_from:
 <section>
 <h2>Patents</h2>
 <ul class="plain dated">
-<li><span><a href="https://patents.google.com/patent/CN117136720A/en">Collection device and method for fallen fruit</a>, CN117136720A</span> <span>Granted, 2026</span></li>
-<li><span><a href="https://patents.google.com/patent/CN120835381A/en">Positioning method based on Wi-Fi channel state information</a>, CN120835381A</span> <span>Published, 2025</span></li>
-<li><span><a href="https://patents.google.com/patent/CN116363541A/en">Behavior detection method based on accumulated displacement</a>, CN116363541A</span> <span>Published, 2023</span></li>
+<li><span><a href="https://patents.google.com/patent/CN117136720B/en">Collection device and method for fallen fruit</a>, CN117136720B</span> <span>Granted, 2026</span></li>
 </ul>
 </section>
 
