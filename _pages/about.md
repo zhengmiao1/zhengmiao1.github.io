@@ -56,7 +56,7 @@ redirect_from:
 </div>
 </article>
 <article class="row">
-<img src="images/figures/smart_glasses.jpg" alt="App icon of the field logging app" width="960" height="600">
+<img src="images/figures/smart_glasses.jpg" alt="Field notes sorted by the pipeline into categories with priorities" width="960" height="600">
 <div>
 <h3>Vision-Language Field Logging with Smart Glasses</h3>
 <p class="meta">VLM, wearables</p>
@@ -72,7 +72,7 @@ redirect_from:
 </div>
 </article>
 <article class="row">
-<img src="images/figures/crop_yield.jpg" alt="False-color satellite view of California cropland" width="960" height="600">
+<img src="images/icons/crop_yield.svg" alt="" width="960" height="600">
 <div>
 <h3>Crop Yield Estimation with Geospatial Embeddings</h3>
 <p class="meta">AlphaEarth, remote sensing</p>
@@ -118,7 +118,7 @@ redirect_from:
 </div>
 </article>
 <article class="row">
-<img src="images/figures/object_detection.jpg" alt="COCO photo with its annotated boxes for a dog, cars and a potted plant" width="960" height="600">
+<img src="images/icons/object_detection.svg" alt="" width="960" height="600">
 <div>
 <h3>Common Object Detection</h3>
 <p class="meta">Detection, data augmentation</p>
@@ -126,7 +126,7 @@ redirect_from:
 </div>
 </article>
 <article class="row">
-<img src="images/figures/visitor_counting.jpg" alt="Crowded beach above a crowd density map of the same scene" width="960" height="600">
+<img src="images/icons/visitor_counting.svg" alt="" width="960" height="600">
 <div>
 <h3>Visitor Counting</h3>
 <p class="meta">Counting, video</p>
@@ -134,7 +134,7 @@ redirect_from:
 </div>
 </article>
 <article class="row">
-<img src="images/figures/satellite.jpg" alt="Farmland in true color and as an NDVI map" width="960" height="600">
+<img src="images/icons/satellite.svg" alt="" width="960" height="600">
 <div>
 <h3>Satellite Imagery Processing System</h3>
 <p class="meta">Remote sensing, NDVI</p>
@@ -169,6 +169,5 @@ redirect_from:
 </ul>
 </section>
 
-<p class="credit">Satellite images contain modified Copernicus Sentinel data 2023 and 2024. Object detection example: <a href="https://www.flickr.com/photos/dphiffer/13918737/">Patient dog</a> by dphiffer, from <a href="https://cocodataset.org/">COCO</a>, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>, cropped, with COCO annotations added and the license plate blurred. Crowd counting example: <a href="https://github.com/dk-liang/CLTR">CLTR</a>, MIT License.</p>
 
 </div>
