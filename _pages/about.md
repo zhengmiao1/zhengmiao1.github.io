@@ -31,7 +31,7 @@ redirect_from:
 </div>
 </article>
 <article class="row">
-<img src="images/figures/fish_counting.jpg" alt="Reef photo from IOCFish5K beside its predicted fish density map" width="960" height="600">
+<img src="images/figures/fish_counting.jpg" alt="Reef photo from IOCFish5K with predicted fish locations" width="960" height="600">
 <div>
 <h3>Fish Counting: From Density Regression to Foundation Models</h3>
 <p class="meta">Foundation models, PEFT, density estimation, ongoing</p>
@@ -57,7 +57,7 @@ redirect_from:
 </div>
 </article>
 <article class="row">
-<img src="images/figures/smart_glasses.jpg" alt="Field photos of plants logged in the project" width="960" height="600">
+<img src="images/figures/smart_glasses.jpg" alt="App icon of the field logging app" width="960" height="600">
 <div>
 <h3>Vision-Language Field Logging with Smart Glasses</h3>
 <p class="meta">VLM, wearables</p>
@@ -65,7 +65,7 @@ redirect_from:
 </div>
 </article>
 <article class="row">
-<img src="images/figures/fish_robot.jpg" alt="Simulated fish following 3D waypoints in MuJoCo" width="960" height="600">
+<img src="images/figures/fish_robot.jpg" alt="Simulated fish robot heading to a waypoint in MuJoCo" width="960" height="600">
 <div>
 <h3>3D Waypoint Navigation for a Simulated Fish Robot</h3>
 <p class="meta">PPO, MuJoCo</p>
@@ -172,6 +172,6 @@ redirect_from:
 </ul>
 </section>
 
-<p class="credit">Satellite images contain modified Copernicus Sentinel data 2023 and 2024. Fish robot rendered with the dm_control fish model.</p>
+<p class="credit">Satellite images contain modified Copernicus Sentinel data 2023 and 2024.</p>
 
 </div>
