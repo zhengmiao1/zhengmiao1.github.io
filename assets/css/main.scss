@@ -44,7 +44,6 @@
     $ink: #111418;
     $muted: #4a5058;
     $link: #0b57d0;
-    $venue: #b3261e;
 
     max-width: 900px;
     margin: 0 auto;
@@ -135,15 +134,10 @@
         }
 
         p { margin: 0; }
-        .meta { color: $venue; font-weight: 600; }
+        .meta { color: $muted; font-weight: 600; }
         .paper { color: $muted; }
     }
 
-    .credit {
-        margin: 2.5em 0 0;
-        color: #5c6670;
-        font-size: .8em;
-    }
 
     .lines {
         margin: 0;

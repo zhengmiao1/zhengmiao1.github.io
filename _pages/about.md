@@ -40,7 +40,7 @@ redirect_from:
 </div>
 </article>
 <article class="row">
-<img src="images/figures/sperm_agent.jpg" alt="Electron microscopy image with segmented sperm heads, midpieces and tails" width="960" height="600">
+<img src="images/figures/sperm_agent.jpg" alt="Semantic and instance segmentation of sperm in an electron microscopy image" width="960" height="600">
 <div>
 <h3>SpermAgent: Multimodal Biological Structure Recognition</h3>
 <p class="meta">Multimodal agents, ongoing</p>
@@ -56,7 +56,7 @@ redirect_from:
 </div>
 </article>
 <article class="row">
-<img src="images/figures/smart_glasses.jpg" alt="Field notes sorted by the pipeline into categories with priorities" width="960" height="600">
+<img src="images/figures/smart_glasses.jpg" alt="Field photo with an excerpt of the image report the pipeline generated for it" width="960" height="600">
 <div>
 <h3>Vision-Language Field Logging with Smart Glasses</h3>
 <p class="meta">VLM, wearables</p>
@@ -88,7 +88,15 @@ redirect_from:
 <p class="paper">Co-author, Expert Systems with Applications, 2021: <a href="https://doi.org/10.1016/j.eswa.2021.115306">paper</a></p>
 </div>
 </article>
-<p>Also co-author of <a href="https://doi.org/10.1016/j.rineng.2025.107035">Toward Resource-Intelligent Greenhouses: A Prospective Vision for Drylands</a>, Results in Engineering, 2025.</p>
+<article class="row">
+<img src="images/figures/greenhouse.jpg" alt="Aquaponics loop linking a fish tank, water treatment and hydroponic plants" width="960" height="600">
+<div>
+<h3>Toward Resource-Intelligent Greenhouses: A Prospective Vision for Drylands</h3>
+<p class="meta">Greenhouses, aquaponics</p>
+<p>A perspective on resource-efficient greenhouses for dry regions.</p>
+<p class="paper">Co-author, Results in Engineering, 2025: <a href="https://doi.org/10.1016/j.rineng.2025.107035">paper</a></p>
+</div>
+</article>
 </section>
 
 <section>
