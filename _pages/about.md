@@ -1,6 +1,6 @@
 ---
 permalink: /
-excerpt: "Zheng Miao is a Ph.D. candidate at UC Davis working on computer vision and multimodal foundation models."
+excerpt: "Zheng Miao is a PhD candidate at UC Davis working on computer vision, vision-language models and LLM agents."
 author_profile: false
 redirect_from:
   - /about/
@@ -12,15 +12,16 @@ redirect_from:
 <header class="intro">
 <div>
 <h1>Zheng Miao <span lang="zh">苗政</span></h1>
-<p>Ph.D. candidate at UC Davis, advised by <a href="https://faculty.engineering.ucdavis.edu/hung/">Tien-Chieh Hung</a> and <a href="https://cs.ucdavis.edu/people/zhe-zhao">Zhe Zhao</a>. I work on <strong>computer vision</strong>, <strong>vision-language models</strong> and <strong>LLM agents</strong>. Previously a Machine Learning Engineer at China Mobile.</p>
-<p><strong>Looking for a Summer 2027 research or ML engineering internship.</strong></p>
+<p>I am a PhD candidate at UC Davis, advised by <a href="https://faculty.engineering.ucdavis.edu/hung/">Tien-Chieh Hung</a> in Biological and Agricultural Engineering and <a href="https://cs.ucdavis.edu/people/zhe-zhao">Zhe Zhao</a> in Computer Science.</p>
+<p>I work on computer vision, focusing on vision-language models and LLM agents for scientific and biological data.</p>
+<p>Previously, I was a machine learning engineer at China Mobile.</p>
 <p class="contact"><a href="mailto:zhmiao@ucdavis.edu">Email</a> / <a href="https://scholar.google.com/citations?user=NJT1fnwAAAAJ&amp;hl=en">Scholar</a> / <a href="https://www.linkedin.com/in/zheng-miao/">LinkedIn</a> / <a href="https://orcid.org/0009-0004-4930-0108">ORCID</a></p>
 </div>
 <img class="portrait" src="images/profile.jpg" alt="Zheng Miao" width="800" height="800">
 </header>
 
 <section>
-<h2>Academic Projects</h2>
+<h2>Research</h2>
 <article class="row">
 <img src="images/figures/fishprotonet.jpg" alt="Prototype decision tree with the matched fish region and its activation map" width="960" height="600">
 <div>
