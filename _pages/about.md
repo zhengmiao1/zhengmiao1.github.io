@@ -32,7 +32,7 @@ redirect_from:
 </div>
 </article>
 <article class="row">
-<img src="images/figures/fish_counting.jpg" alt="Reef photo from IOCFish5K with predicted fish locations" width="960" height="600">
+<img src="images/figures/fish_counting.jpg" alt="Reef scene with a dense fish school and the same view with every predicted fish marked" width="960" height="600">
 <div>
 <h3>Fish Counting: From Density Regression to Foundation Models</h3>
 <p class="meta">Foundation models, PEFT, density estimation, ongoing</p>
@@ -41,7 +41,7 @@ redirect_from:
 </div>
 </article>
 <article class="row">
-<img src="images/figures/sperm_agent.jpg" alt="Semantic and instance segmentation of sperm in an electron microscopy image" width="960" height="600">
+<img src="images/figures/sperm_agent.jpg" alt="Electron microscopy image of two crossing sperm and the same image with segmented parts" width="960" height="600">
 <div>
 <h3>SpermAgent: Multimodal Biological Structure Recognition</h3>
 <p class="meta">Multimodal agents, ongoing</p>
@@ -90,7 +90,7 @@ redirect_from:
 </div>
 </article>
 <article class="row">
-<img src="images/figures/greenhouse.jpg" alt="Aquaponics loop linking a fish tank, water treatment and hydroponic plants" width="960" height="600">
+<img src="images/figures/greenhouse.jpg" alt="Greenhouse where a fish tank feeds hydroponic plants" width="960" height="600">
 <div>
 <h3>Toward Resource-Intelligent Greenhouses: A Prospective Vision for Drylands</h3>
 <p class="meta">Greenhouses, aquaponics</p>
