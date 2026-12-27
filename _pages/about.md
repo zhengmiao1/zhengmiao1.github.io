@@ -52,8 +52,8 @@ redirect_from:
 <img src="images/figures/supplement_agent.jpg" alt="Map of supplement interactions with drugs, conditions and other supplements" width="960" height="600">
 <div>
 <h3>Dietary Supplement Assessment and Reasoning Agent</h3>
-<p class="meta">LLM agents</p>
-<p>Interactive supplement assessment and nutrition consultation.</p>
+<p class="meta">LLM agents, personalization, knowledge graph</p>
+<p>An interactive agent for personalized supplement assessment and nutrition consultation.</p>
 </div>
 </article>
 <article class="row">

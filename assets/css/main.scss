@@ -44,11 +44,12 @@
     $ink: #000;
     $link: #1772d0;
 
-    max-width: 900px;
+    // Text grows with the window, and every size below follows it.
+    max-width: 54em;
     margin: 0 auto;
     padding: 2.5em 0 4em;
     color: $ink;
-    font-size: 18px;
+    font-size: unquote('clamp(18px, 15px + .47vw, 24px)');
     line-height: 1.55;
 
     a {
@@ -97,6 +98,12 @@
         flex: none;
         width: 230px;
         height: 230px;
+
+        @include breakpoint($medium) {
+            width: 14em;
+            height: 14em;
+        }
+
         object-fit: cover;
     }
 
@@ -119,7 +126,7 @@
             border: 1px solid #d5d9de;
             border-radius: 4px;
 
-            @include breakpoint($medium) { width: 180px; }
+            @include breakpoint($medium) { width: 12em; }
         }
 
         p { margin: 0; }
