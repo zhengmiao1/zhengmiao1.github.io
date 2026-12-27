@@ -16,7 +16,7 @@ redirect_from:
 <p><strong>Looking for a Summer 2027 research or ML engineering internship.</strong></p>
 <p class="contact"><a href="mailto:zhmiao@ucdavis.edu">Email</a> / <a href="https://scholar.google.com/citations?user=NJT1fnwAAAAJ&amp;hl=en">Scholar</a> / <a href="https://www.linkedin.com/in/zheng-miao/">LinkedIn</a> / <a href="https://orcid.org/0009-0004-4930-0108">ORCID</a></p>
 </div>
-<img class="portrait" src="images/profile.jpg" alt="Zheng Miao" width="580" height="580">
+<img class="portrait" src="images/profile.jpg" alt="Zheng Miao" width="800" height="800">
 </header>
 
 <section>
