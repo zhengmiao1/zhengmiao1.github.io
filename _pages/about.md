@@ -84,7 +84,7 @@ redirect_from:
 <img src="images/figures/sfpn.jpg" alt="Shortcut feature pyramid structure" width="960" height="600">
 <div>
 <h3>S-FPN: Sea Cucumber Detection in Underwater Images</h3>
-<p class="meta">Object detection, FPN</p>
+<p class="meta">Object detection</p>
 <p>A shortcut feature pyramid network for detecting sea cucumbers.</p>
 <p class="paper">Co-author, Expert Systems with Applications, 2021: <a href="https://doi.org/10.1016/j.eswa.2021.115306">paper</a></p>
 </div>
