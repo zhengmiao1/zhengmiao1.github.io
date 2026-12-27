@@ -169,14 +169,4 @@ redirect_from:
 </ul>
 </section>
 
-<section>
-<h2>Honors</h2>
-<ul class="lines">
-<li><span>Continuing Graduate Study Fellowship</span> <span>2026</span></li>
-<li><span>Jastro Shields Award</span> <span>2024 - 2026</span></li>
-<li><span>Feed-Protect-Care Global Ph.D. Platform</span> <span>2025</span></li>
-</ul>
-</section>
-
-
 </div>
