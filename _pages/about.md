@@ -34,9 +34,9 @@ redirect_from:
 <article class="row">
 <img src="images/figures/fish_counting.jpg" alt="Reef scene with a dense fish school and the same view with every predicted fish marked" width="960" height="600">
 <div>
-<h3>Fish Counting: From Density Regression to Foundation Models</h3>
-<p class="meta">Foundation models, PEFT, density estimation, ongoing</p>
-<p>Counts dense, overlapping fish. From a lightweight density network in my master's thesis to adapting counting foundation models.</p>
+<h3>Can Vision–Language Models Enable Direct Fish Counting in Aquaculture?</h3>
+<p class="meta">Vision-language models, zero-shot counting</p>
+<p>Tests how well general-purpose and counting-specific vision-language models count fish without retraining.</p>
 <p class="paper">First author, Aquaculture America, 2026: <a href="https://www.was.org/Meeting/pdf/Posters/AA2026_0353.pdf">poster</a></p>
 </div>
 </article>
